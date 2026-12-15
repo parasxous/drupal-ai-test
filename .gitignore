@@ -1,0 +1,17 @@
+# Composer-managed code
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+# Local files and settings
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/settings.local.php
+/web/sites/*/settings.ddev.php
+.env
+node_modules/
+# eu-drupal-kit personal files
+/.claude/local/
+/.claude/settings.local.json

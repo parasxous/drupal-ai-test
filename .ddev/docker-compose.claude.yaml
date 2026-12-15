@@ -1,0 +1,11 @@
+# eu-drupal-kit: keep Claude's login, settings and installed plugins outside the container,
+# so they survive `ddev restart` / rebuilds and are shared by all your DDEV projects.
+# Copy to <project>/.ddev/docker-compose.claude.yaml.
+# Before the first `ddev restart`, create the folder on your machine:  mkdir -p ~/.claude-ddev
+# If ${HOME} is not expanded on your system, replace it with the absolute path.
+services:
+  web:
+    environment:
+      - CLAUDE_CONFIG_DIR=/mnt/claude-config
+    volumes:
+      - ${HOME}/.claude-ddev:/mnt/claude-config

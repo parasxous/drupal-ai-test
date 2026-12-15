@@ -1,0 +1,6 @@
+# eu-drupal-kit: Claude Code + Subversion in the DDEV web container.
+# Copy this file to <project>/.ddev/web-build/Dockerfile.claude and run `ddev restart`.
+RUN npm install -g @anthropic-ai/claude-code && npm cache clean --force
+RUN apt-get update \
+ && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends subversion \
+ && rm -rf /var/lib/apt/lists/*
