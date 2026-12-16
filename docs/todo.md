@@ -19,6 +19,6 @@
 - [x] Prepare per-environment settings outside Git for `hash_salt`, database settings and `trusted_host_patterns` outside Git
 - [ ] On the production server: create `web/sites/default/settings.local.php` from `docs/settings.local.example.php`
 - [x] Contact form with Webform
-- [ ] Spam protection for the contact form (Honeypot 2.2.2 fits)
+- [x] Spam protection for the contact form (Honeypot)
 - [ ] Set the real site email address (now `admin@example.com`), contact messages go there
 - [ ] Push `main` to GitHub

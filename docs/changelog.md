@@ -78,4 +78,10 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Why: visitors need a simple way to write to the site owners
 - Decision: new contrib webform 6.3 — stores, lists and exports messages without custom code; core Contact only sends email
 - Changed: `composer.json`, `composer.lock`; `webform.webform.contact` (name, email, subject, message, consent; path `/contact`), `webform.settings` and the other Webform defaults; `user.role.authenticated` (Webform's own text format); theme `scss/modules/_form.scss`
-- Notes: messages are deleted after 180 days by cron and no IP address is stored; email goes to the site address, still `admin@example.com`; the "Contact" menu link is content, so it must be created again on another environment; no spam protection yet
+- Notes: messages are deleted after 180 days by cron and no IP address is stored; email goes to the site address, still `admin@example.com`; the "Contact" menu link is content, so it must be created again on another environment
+
+### Spam protection for the contact form
+- Why: a public form without protection fills up with spam
+- Decision: new contrib honeypot 2.2 — works inside Webform, no puzzle for visitors and no external service
+- Changed: `composer.json`, `composer.lock`, `core.extension`, `honeypot.settings`; `webform.webform.contact` (hidden field and 5 second minimum)
+- Notes: only the contact form is protected
