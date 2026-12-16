@@ -15,5 +15,7 @@
 - [x] Give a role permission to create and edit News
 - [x] Add a menu link to `/news`
 - [x] Choose a front-end theme for visitors (they get the admin theme now)
-- [ ] Review `.claude/settings.json` permissions (`curl -s`, drush write commands, reading secret files)
-- [ ] Before production: set `hash_salt`, database settings and `trusted_host_patterns` outside Git
+- [x] Review `.claude/settings.json` permissions (`curl -s`, drush write commands, reading secret files)
+- [x] Prepare per-environment settings outside Git for `hash_salt`, database settings and `trusted_host_patterns` outside Git
+- [ ] On the production server: create `web/sites/default/settings.local.php` from `docs/settings.local.example.php`
+- [ ] Push `main` to GitHub

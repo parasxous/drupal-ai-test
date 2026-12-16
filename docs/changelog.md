@@ -62,3 +62,14 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Why: visitors need a link to the news list
 - Decision: config — menu setting on the `news` view page, so it is exported with the config
 - Changed: `views.view.news` (display `page_1`)
+
+### Per-environment settings outside Git
+- Why: database login, hash salt and trusted hosts must not be in the repository
+- Decision: Drupal's own `settings.local.php` convention; the file is already ignored by Git
+- Changed: `web/sites/default/settings.php` (includes `settings.local.php` when it exists); `docs/settings.local.example.php`
+- Notes: without the file a server has no hash salt and no database, so Drupal does not start; DDEV works as before
+
+### Tighter Claude Code permissions
+- Why: every drush command and `curl -s` ran without a question
+- Decision: allow only read commands and cache rebuild; the rest asks
+- Changed: `.claude/settings.json` (also blocks reading secret files and database dumps, and the `vendor/bin/drush` form of the blocked commands)

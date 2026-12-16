@@ -1,8 +1,34 @@
 {
   "permissions": {
     "allow": [
-      "Bash(drush:*)",
-      "Bash(vendor/bin/drush:*)",
+      "Bash(drush status:*)",
+      "Bash(drush config:status:*)",
+      "Bash(drush config:get:*)",
+      "Bash(drush cget:*)",
+      "Bash(drush pm:list:*)",
+      "Bash(drush pml:*)",
+      "Bash(drush watchdog:show:*)",
+      "Bash(drush ws:*)",
+      "Bash(drush updatedb:status:*)",
+      "Bash(drush updbst:*)",
+      "Bash(drush role:list:*)",
+      "Bash(drush views:list:*)",
+      "Bash(drush cache:rebuild:*)",
+      "Bash(drush cr:*)",
+      "Bash(vendor/bin/drush status:*)",
+      "Bash(vendor/bin/drush config:status:*)",
+      "Bash(vendor/bin/drush config:get:*)",
+      "Bash(vendor/bin/drush cget:*)",
+      "Bash(vendor/bin/drush pm:list:*)",
+      "Bash(vendor/bin/drush pml:*)",
+      "Bash(vendor/bin/drush watchdog:show:*)",
+      "Bash(vendor/bin/drush ws:*)",
+      "Bash(vendor/bin/drush updatedb:status:*)",
+      "Bash(vendor/bin/drush updbst:*)",
+      "Bash(vendor/bin/drush role:list:*)",
+      "Bash(vendor/bin/drush views:list:*)",
+      "Bash(vendor/bin/drush cache:rebuild:*)",
+      "Bash(vendor/bin/drush cr:*)",
       "Bash(composer show:*)",
       "Bash(composer why:*)",
       "Bash(composer why-not:*)",
@@ -21,15 +47,15 @@
       "Bash(svn diff:*)",
       "Bash(svn log:*)",
       "Bash(svn info:*)",
-      "Bash(date:*)",
-      "Bash(curl -s:*)"
+      "Bash(date:*)"
     ],
     "ask": [
       "Bash(composer require:*)",
       "Bash(composer remove:*)",
       "Bash(composer update:*)",
       "Bash(git commit:*)",
-      "Bash(svn add:*)"
+      "Bash(svn add:*)",
+      "Bash(curl:*)"
     ],
     "deny": [
       "Bash(git push:*)",
@@ -42,7 +68,20 @@
       "Bash(drush site:install:*)",
       "Edit(.ddev/**)",
       "Write(.ddev/**)",
-      "Read(.env)"
+      "Read(.env)",
+      "Bash(vendor/bin/drush sql-drop:*)",
+      "Bash(vendor/bin/drush sql:drop:*)",
+      "Bash(vendor/bin/drush si:*)",
+      "Bash(vendor/bin/drush site-install:*)",
+      "Bash(vendor/bin/drush site:install:*)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(web/sites/*/settings.local.php)",
+      "Read(web/sites/*/settings.ddev.php)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/*.sql)",
+      "Read(**/*.sql.gz)"
     ]
   }
 }
