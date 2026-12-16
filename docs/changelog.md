@@ -26,3 +26,10 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Why: high severity advisory GHSA-cq4x-wmwc-7frq (path traversal) in versions before 2.4.0
 - Decision: dependency update within the existing `^2.3` constraint
 - Changed: `composer.lock` (2.3.0 → 2.4.0)
+
+## 2026-12-16
+
+### Security update: Symfony 7.4.27
+- Why: 34 advisories (1 critical, several high) in 8 Symfony packages
+- Decision: dependency update within the existing constraints
+- Changed: `composer.lock` (17 Symfony packages to 7.4.27); `composer audit` reports no advisories afterwards
