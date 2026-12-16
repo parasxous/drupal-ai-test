@@ -1,0 +1,10 @@
+// Keep a long checkbox label next to its box on narrow screens.
+.form-type-checkbox,
+.js-form-type-checkbox {
+  display: flex;
+  align-items: baseline;
+
+  input {
+    flex: none;
+  }
+}
