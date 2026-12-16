@@ -7,8 +7,8 @@
 - Drupal core: 11.5.0
 - Base: drupal/recommended-project (drupal/core-recommended ^11.5), no distribution
 - Install profile: standard
-- Active theme (custom subtheme): default_admin (core, web/core/themes/default_admin); no custom subtheme yet
-- Base theme chain: none (default_admin has `base theme: false`)
+- Active theme (custom subtheme): mysite (web/themes/custom/mysite); SCSS build: `npm install && npm run build` in the theme folder
+- Base theme chain: mysite → zurb_foundation (contrib, 9.0.0-beta3) → stable9 (core)
 - Admin theme: default_admin
 - Languages: en (default: en)
 - EU components: none

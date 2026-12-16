@@ -45,4 +45,7 @@ module:
   standard: 1000
 theme:
   default_admin: 0
+  stable9: 0
+  zurb_foundation: 0
+  mysite: 0
 profile: standard

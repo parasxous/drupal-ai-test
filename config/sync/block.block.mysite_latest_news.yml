@@ -1,4 +1,4 @@
-uuid: 04d48ae6-55dc-418a-b9d6-344387802184
+uuid: 1c8bd126-e86a-41f4-af45-415de818f404
 langcode: en
 status: true
 dependencies:
@@ -8,11 +8,11 @@ dependencies:
     - system
     - views
   theme:
-    - default_admin
-id: default_admin_latest_news
-theme: default_admin
-region: content
-weight: 10
+    - mysite
+id: mysite_latest_news
+theme: mysite
+region: sidebar_second
+weight: 0
 provider: null
 plugin: 'views_block:news-block_latest'
 settings:

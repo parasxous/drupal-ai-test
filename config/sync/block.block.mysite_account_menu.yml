@@ -1,0 +1,25 @@
+uuid: 0c895fc2-329b-44ff-a2cf-64052a1b858c
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - mysite
+id: mysite_account_menu
+theme: mysite
+region: footer_last
+weight: 0
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

@@ -1,0 +1,42 @@
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.top-bar .menu-text a {
+  padding: 0;
+  color: inherit;
+}
+
+.top-bar .is-active > a {
+  font-weight: $global-weight-bold;
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid $black;
+  outline-offset: 2px;
+}
+
+.footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid $medium-gray;
+}
+
+.bottom-bar {
+  margin: 1rem 0 0;
+}
+
+.breadcrumbs {
+  margin-top: 1rem;
+}
+
+.links.inline {
+  margin-left: 0;
+  list-style: none;
+}
+
+.sidebar .block-title {
+  font-size: 1.5rem;
+}

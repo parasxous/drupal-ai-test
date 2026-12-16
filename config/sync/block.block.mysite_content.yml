@@ -1,0 +1,22 @@
+uuid: e55a4065-bff3-41fc-ad00-d8e6d59d828f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - mysite
+_core:
+  default_config_hash: A0bSgTfhz7M_3ljjCoyrdKWwh-8s_9VsLVJzb4fzE3c
+id: mysite_content
+theme: mysite
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

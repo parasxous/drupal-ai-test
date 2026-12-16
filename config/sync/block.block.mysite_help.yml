@@ -1,0 +1,22 @@
+uuid: 0878cd6f-b853-4cc0-8748-732306ef7d60
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - mysite
+_core:
+  default_config_hash: WMumqujKj0N-VVFZK_ombqoMNCvTo1l0xzsbXBV6sjE
+id: mysite_help
+theme: mysite
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

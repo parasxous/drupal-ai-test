@@ -1,0 +1,35 @@
+// Foundation with this theme's settings, then the theme's own partials.
+// Build: npm install && npm run build
+@charset 'utf-8';
+@import 'settings';
+@import 'foundation';
+
+@include foundation-global-styles;
+@include foundation-forms;
+@include foundation-typography;
+@include foundation-xy-grid-classes;
+@include foundation-button;
+@include foundation-button-group;
+@include foundation-close-button;
+@include foundation-label;
+@include foundation-table;
+@include foundation-breadcrumbs;
+@include foundation-callout;
+@include foundation-card;
+@include foundation-dropdown;
+@include foundation-pagination;
+@include foundation-menu;
+@include foundation-menu-icon;
+@include foundation-drilldown-menu;
+@include foundation-dropdown-menu;
+@include foundation-off-canvas;
+@include foundation-reveal;
+@include foundation-sticky;
+@include foundation-title-bar;
+@include foundation-top-bar;
+@include foundation-flex-classes;
+@include foundation-visibility-classes;
+
+@import 'base/drupal';
+@import 'layout/page';
+@import 'modules/news';

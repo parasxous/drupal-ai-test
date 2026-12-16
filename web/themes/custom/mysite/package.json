@@ -1,0 +1,12 @@
+{
+  "name": "mysite-theme",
+  "private": true,
+  "scripts": {
+    "build": "sass --quiet-deps --silence-deprecation=import,global-builtin,slash-div,color-functions --no-source-map --style=compressed --load-path=node_modules/foundation-sites/scss scss/mysite.scss css/mysite.css",
+    "watch": "npm run build -- --watch"
+  },
+  "devDependencies": {
+    "foundation-sites": "6.7.4",
+    "sass": "^1.80.0"
+  }
+}

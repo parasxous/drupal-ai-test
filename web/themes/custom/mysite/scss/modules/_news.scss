@@ -1,0 +1,23 @@
+.node--type-news {
+  .field--name-field-news-date {
+    margin-bottom: 0.5rem;
+    color: $dark-gray;
+    font-size: 0.875rem;
+  }
+
+  .field--name-field-news-image {
+    margin-bottom: 1rem;
+  }
+
+  &.node--view-mode-teaser {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid $light-gray;
+  }
+}
+
+.sidebar .node--type-news {
+  .node-title {
+    font-size: 1.125rem;
+  }
+}

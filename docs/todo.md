@@ -13,7 +13,7 @@
 - [x] Decide what happens to old News URLs when a title changes (Redirect module, or keep the original alias)
 - [x] Choose a public front page, or move the "Latest news" block (the current front page gives 403 to anonymous visitors)
 - [x] Give a role permission to create and edit News
-- [ ] Add a menu link to `/news`
-- [ ] Choose a front-end theme for visitors (they get the admin theme now)
+- [x] Add a menu link to `/news`
+- [x] Choose a front-end theme for visitors (they get the admin theme now)
 - [ ] Review `.claude/settings.json` permissions (`curl -s`, drush write commands, reading secret files)
 - [ ] Before production: set `hash_salt`, database settings and `trusted_host_patterns` outside Git

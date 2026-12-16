@@ -51,3 +51,14 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Decision: config — permissions on the existing `content_editor` role
 - Changed: `user.role.content_editor` (create, edit own/any, view and revert revisions of News)
 - Notes: no permission to delete News
+
+### Front-end theme on ZURB Foundation
+- Why: visitors got the admin theme
+- Decision: contrib base theme zurb_foundation 9.0.0-beta3 + custom subtheme `mysite`, as requested. There is no stable release, so Drupal security advisories do not cover it
+- Changed: `composer.json`, `composer.lock`; `web/themes/custom/mysite`; `system.theme`; `block.block.mysite_*`; "Latest news" block rebuilt in the right sidebar of `/news/*`
+- Notes: the admin theme stays `default_admin`; SCSS is built with plain `sass` because the starter's gulp setup is outdated; the subtheme overrides `node.html.twig` (missing classes) and `menu--main.html.twig` (menu button label, nested nav)
+
+### Menu link to News
+- Why: visitors need a link to the news list
+- Decision: config — menu setting on the `news` view page, so it is exported with the config
+- Changed: `views.view.news` (display `page_1`)

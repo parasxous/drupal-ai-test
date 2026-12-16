@@ -1,0 +1,20 @@
+uuid: fb583f26-b70e-4131-bc60-e0e6ab6a2bfe
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mysite
+_core:
+  default_config_hash: kS_bn150yD1JkjLZ3KXzxiu_utZAeHo3lBg8JHFLv60
+id: mysite_local_actions
+theme: mysite
+region: content
+weight: -20
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

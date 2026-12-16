@@ -1,0 +1,22 @@
+uuid: 5bf21fa8-313c-48f4-93d2-bee9b936e84b
+langcode: en
+status: true
+dependencies:
+  theme:
+    - mysite
+_core:
+  default_config_hash: KxeVrufbNdEHyWTX59ecZS4IKqRyAZHDmElZrPbUMmo
+id: mysite_primary_local_tasks
+theme: mysite
+region: content
+weight: -40
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

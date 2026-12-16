@@ -1,0 +1,12 @@
+_core:
+  default_config_hash: vnlsKQD9BbtKNxM4G6IW2lU24md9P8-e6PLFOGtD4Hg
+zurb_foundation_disable_base_css: 1
+zurb_foundation_disable_base_js: 0
+zurb_foundation_top_bar_enable: 1
+zurb_foundation_top_bar_grid: 0
+zurb_foundation_top_bar_sticky: 0
+zurb_foundation_top_bar_menu_text: Menu
+zurb_foundation_top_bar_back_text: Back
+zurb_foundation_top_bar_is_hover: 1
+zurb_foundation_meta_header_grid: 1
+zurb_foundation_block_copyright_show: 1
