@@ -1,0 +1,29 @@
+uuid: 04d48ae6-55dc-418a-b9d6-344387802184
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.news
+  module:
+    - system
+    - views
+  theme:
+    - default_admin
+id: default_admin_latest_news
+theme: default_admin
+region: content
+weight: 10
+provider: null
+plugin: 'views_block:news-block_latest'
+settings:
+  id: 'views_block:news-block_latest'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

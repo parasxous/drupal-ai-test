@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(drush:*)",
+      "Bash(vendor/bin/drush:*)",
+      "Bash(composer show:*)",
+      "Bash(composer why:*)",
+      "Bash(composer why-not:*)",
+      "Bash(composer outdated:*)",
+      "Bash(composer validate:*)",
+      "Bash(vendor/bin/phpcs:*)",
+      "Bash(vendor/bin/phpcbf:*)",
+      "Bash(vendor/bin/phpstan:*)",
+      "Bash(php -l:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git show:*)",
+      "Bash(svn status:*)",
+      "Bash(svn diff:*)",
+      "Bash(svn log:*)",
+      "Bash(svn info:*)",
+      "Bash(date:*)",
+      "Bash(curl -s:*)"
+    ],
+    "ask": [
+      "Bash(composer require:*)",
+      "Bash(composer remove:*)",
+      "Bash(composer update:*)",
+      "Bash(git commit:*)",
+      "Bash(svn add:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(svn commit:*)",
+      "Bash(svn ci:*)",
+      "Bash(drush sql-drop:*)",
+      "Bash(drush sql:drop:*)",
+      "Bash(drush si:*)",
+      "Bash(drush site-install:*)",
+      "Bash(drush site:install:*)",
+      "Edit(.ddev/**)",
+      "Write(.ddev/**)",
+      "Read(.env)"
+    ]
+  }
+}

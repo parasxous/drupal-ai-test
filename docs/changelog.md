@@ -1,0 +1,28 @@
+# Changelog
+
+One entry per task, newest date at the bottom. Written by `/task`; used for release notes and technical documentation.
+
+## 2026-12-15
+
+### News content type and /news page
+- Why: editors need news items with title, date, text and image, and a page that lists them
+- Decision: config — core fields, displays and Views cover everything; no contrib or custom code needed
+- Changed: `node.type.news`; fields `field_news_date`, `field_news_image`, `field_news_text`; form, default and teaser displays; `views.view.news` (page `/news`, 10 per page, newest date first)
+- Notes: no role can create News yet except the administrator; no menu link to `/news`; the site still uses the admin theme for visitors
+
+### Latest news block
+- Why: show the 3 latest news items in a block
+- Decision: config — extra block display on the existing `news` view; a custom module would only duplicate what Views does
+- Changed: `views.view.news` (display `block_latest`, 3 items, no pager, title "Latest news"); `block.block.default_admin_latest_news` (region content, front page only)
+- Notes: the front page is `/admin/welcome`, which returns 403 to anonymous visitors, so they do not see the block until the front page or the block placement changes
+
+### Automatic URL aliases for News
+- Why: News items need readable URLs without typing an alias by hand
+- Decision: new contrib pathauto 1.16 (with token) — core only supports manual aliases
+- Changed: `composer.json`, `composer.lock`; `pathauto.pattern.news` (`/news/[node:title]`), `pathauto.settings`, `core.extension`, token view modes; alias `/news/test` generated for the existing item
+- Notes: when a title changes the alias changes too and the old URL stops working (no Redirect module); ctools is downloaded only because Composer requires it and is not enabled
+
+### Security update: composer/installers 2.4.0
+- Why: high severity advisory GHSA-cq4x-wmwc-7frq (path traversal) in versions before 2.4.0
+- Decision: dependency update within the existing `^2.3` constraint
+- Changed: `composer.lock` (2.3.0 → 2.4.0)

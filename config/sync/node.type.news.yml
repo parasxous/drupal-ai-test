@@ -1,0 +1,11 @@
+uuid: e20ea4c5-23d5-4292-889d-052b65157450
+langcode: en
+status: true
+dependencies: {  }
+name: News
+type: news
+description: 'News items, listed by date on the <em>/news</em> page.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

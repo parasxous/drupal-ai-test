@@ -1,0 +1,19 @@
+uuid: d4fff9f0-a7b1-4a5c-a958-389db52d91ef
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_news_text
+field_name: field_news_text
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
