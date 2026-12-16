@@ -33,3 +33,15 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Why: 34 advisories (1 critical, several high) in 8 Symfony packages
 - Decision: dependency update within the existing constraints
 - Changed: `composer.lock` (17 Symfony packages to 7.4.27); `composer audit` reports no advisories afterwards
+
+### Redirects for changed News URLs
+- Why: when a News title changes, its alias changes and the old URL stopped working
+- Decision: new contrib redirect 1.13 — works with pathauto, so titles and URLs stay in step and old links keep working
+- Changed: `composer.json`, `composer.lock`; `core.extension`, `redirect.settings`, `views.view.redirect`, `system.action.redirect_delete_action`
+- Notes: old aliases answer with a 301 to the new one; `/node/N` now also redirects to its alias
+
+### Public front page
+- Why: the front page was `/admin/welcome`, which gives 403 to anonymous visitors
+- Decision: config — use the existing `/news` page; the "Latest news" block moved to the single news pages, because on the list it would repeat the same items
+- Changed: `system.site` (`page.front: /news`); `block.block.default_admin_latest_news` (shown on `/news/*`)
+- Notes: `/news` redirects (301) to `/` while it is the front page

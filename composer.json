@@ -21,6 +21,7 @@
         "drupal/core-recipe-unpack": "^11.5",
         "drupal/core-recommended": "^11.5",
         "drupal/pathauto": "^1.16",
+        "drupal/redirect": "^1.13",
         "drush/drush": "^13.8"
     },
     "conflict": {
