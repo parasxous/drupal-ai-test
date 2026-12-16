@@ -45,3 +45,9 @@ One entry per task, newest date at the bottom. Written by `/task`; used for rele
 - Decision: config — use the existing `/news` page; the "Latest news" block moved to the single news pages, because on the list it would repeat the same items
 - Changed: `system.site` (`page.front: /news`); `block.block.default_admin_latest_news` (shown on `/news/*`)
 - Notes: `/news` redirects (301) to `/` while it is the front page
+
+### Content editors can manage News
+- Why: only the administrator could create News
+- Decision: config — permissions on the existing `content_editor` role
+- Changed: `user.role.content_editor` (create, edit own/any, view and revert revisions of News)
+- Notes: no permission to delete News

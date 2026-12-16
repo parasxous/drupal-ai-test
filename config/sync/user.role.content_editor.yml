@@ -2,6 +2,8 @@ uuid: dd3521cc-a63c-4519-a3d9-81aaaa48872c
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.news
   module:
     - contextual
     - file
@@ -22,9 +24,14 @@ permissions:
   - 'access files overview'
   - 'access navigation'
   - 'administer url aliases'
+  - 'create news content'
   - 'create url aliases'
   - 'delete own files'
+  - 'edit any news content'
+  - 'edit own news content'
   - 'revert all revisions'
+  - 'revert news revisions'
   - 'view all revisions'
+  - 'view news revisions'
   - 'view own unpublished content'
   - 'view the administration theme'
